@@ -3,7 +3,7 @@ AI 기반 연구 설정 파서
 자연어 연구 설명 → 파이프라인 설정 JSON 자동 추출
 
 지원 모델 (Google AI Studio 무료 tier):
-  - gemini-2.0-flash  (기본값, 빠름·정확)
+  - gemini-3.5-flash-lite  (기본값, 빠름·정확)
   - gemma-3-27b-it    (오픈소스, 무료)
 
 사용:
@@ -201,7 +201,7 @@ and set other fields to reasonable defaults or empty values."""
 class ResearchSetupParser:
     """Gemini/Gemma 기반 연구 설정 자동 추출"""
 
-    def __init__(self, api_key: str, model: str = "gemini-2.0-flash"):
+    def __init__(self, api_key: str, model: str = "gemini-3.5-flash-lite"):
         self.api_key = api_key
         self.model   = model
         self._client = None

@@ -191,7 +191,7 @@ def extract_cpg_with_gemini(
         sampled = _sample_text(text, max_chars=20000)
         prompt  = EXTRACTION_PROMPT.format(text=sampled)
 
-        _models = ["gemini-2.5-flash", "gemini-3.6-flash", "gemini-2.5-pro"]
+        _models = ["gemini-2.5-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
         response = None
         last_err = None
         for _m in _models:

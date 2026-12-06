@@ -10,7 +10,7 @@ SETTINGS_PATH = Path.home() / ".netpharm_settings.json"
 DEFAULTS = {
     "gemini_api_key": "",
     "setup_model":    "gemma-4-31b-it",      # AI 설정 파서 모델
-    "ai_model":       "gemini-3.5-flash",      # AI 해석 모델
+    "ai_model":       "gemini-3.5-flash-lite",      # AI 해석 모델
     "ppi_min_score":  400,
     "fdr_cutoff":     0.05,
     "anthropic_api_key": "",

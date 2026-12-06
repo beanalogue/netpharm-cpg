@@ -2,8 +2,8 @@
 Network Pharmacology — AI Interpreter
 Gemini API를 이용한 분석 결과 해석 및 논문 초안 생성
 
-사용 모델: gemini-2.0-flash (무료 티어)
-  - 15 RPM, 1M tokens/day
+사용 모델: gemini-3.5-flash (무료 티어)
+  - 무료 등급은 3.6-flash로 라우팅되어 지연·503이 잦음 — 대량 호출은 gemini-3.5-flash-lite 권장
 """
 
 import os

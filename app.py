@@ -139,7 +139,7 @@ if "settings_loaded" not in st.session_state:
     st.session_state.settings_loaded = True
     st.session_state.gemini_key      = _saved.get("gemini_api_key", "")
     st.session_state.setup_model     = _saved.get("setup_model", "gemma-4-31b-it")
-    st.session_state.ai_model        = _saved.get("ai_model", "gemini-3.6-flash")
+    st.session_state.ai_model        = _saved.get("ai_model", "gemini-3.5-flash-lite")
     st.session_state.ppi_score_saved = _saved.get("ppi_min_score", 400)
     st.session_state.fdr_saved       = _saved.get("fdr_cutoff", 0.05)
     st.session_state.top_n_saved     = _saved.get("top_n", 15)
@@ -1722,7 +1722,7 @@ with tab_ai:
     elif not st.session_state.gemini_key:
         st.warning("사이드바에서 Gemini API Key를 입력하세요.")
     else:
-        st.caption(f"모델: {st.session_state.get('ai_model', 'gemini-3.6-flash')} | 무료 티어")
+        st.caption(f"모델: {st.session_state.get('ai_model', 'gemini-3.5-flash-lite')} | 무료 티어")
 
         def _get_context():
             net    = result.get("network",{})
